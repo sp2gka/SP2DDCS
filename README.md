@@ -2,8 +2,6 @@
 
 Eksperymentalny tryb cyfrowy **DQPSK 125 Bd** dla krótkofalowców, z własnym programem do odbioru i nadawania. Układ okna zbliżony do programów do trybów slotowych. Projekt niezależny, niezwiązany z WSJT-X.
 
-> **Status:** wersja eksperymentalna. Modem sprawdzono w symulacji. Przed użyciem w eterze przetestuj program na sztucznym obciążeniu.
-
 ## Tryb
 
 - Różnicowa QPSK, 125 Bd, filtr RRC (α = 0,35), pasmo ok. 170 Hz
