@@ -46,6 +46,3 @@ Ze źródeł: uruchom `build.bat`.
 
 Tryb jest jawny i nieszyfrowany. Podawaj znak wywoławczy i przestrzegaj planu pasm IARU oraz polskich przepisów.
 
-## Licencja
-
-(wybierz licencję, np. MIT)
